@@ -8,7 +8,7 @@ The Atari 2600 Video Computer System (VCS), introduced in 1977, was the most pop
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 

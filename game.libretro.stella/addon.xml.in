@@ -19,7 +19,7 @@
 		<savestate_features>deterministic</savestate_features>
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<license>GPLv2</license>
+		<license>GPL-2.0-or-later</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.stella</source>
 		<assets>
